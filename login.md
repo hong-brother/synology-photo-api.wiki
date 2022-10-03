@@ -116,3 +116,13 @@ https://192.168.0.11:5001/photo/webapi/entry.cgi?api=SYNO.FotoTeam.Browse.Folder
   "success": true
 }
 ```
+
+## List items in a folder
+
+```
+[https://192.168.0.11:5001/photo/webapi/entry.cgi?api=SYNO.FotoTeam.Browse.Item&version=1&method=list&offset=0&limit=100&folder_id=5&additional=["thumbnail"]](https://192.168.0.11:5001/photo/webapi/entry.cgi?api=SYNO.FotoTeam.Browse.Item&version=1&method=list&offset=0&limit=100&folder_id=14&additional=[%22thumbnail%22])
+```
+## Get Imges
+```
+https://192.168.0.11:5001/photo/mo/sharing/webapi/entry.cgi?api=SYNO.FotoTeam.Thumbnail&method=get&version=1&id=1&cache_key=40808_1633659236&type=unit&size=sm
+```

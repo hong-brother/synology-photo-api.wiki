@@ -4,7 +4,7 @@
 
 - GET LOGIN
 ```javascript
-https://192.168.0.11:5001/webapi/auth.cgi?api=SYNO.API.Auth&version=3&method=login&account=!!!!&passwd=!!!!&session=FileStation&format=sid
+https://192.168.0.11:5001/webapi/auth.cgi?api=SYNO.API.Auth&version=3&method=login&account=<user>&passwd=<password>&session=FileStation&format=sid
 ```
 
 - RESPONSE
